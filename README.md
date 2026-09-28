@@ -49,5 +49,4 @@ $ npm start
 ```
 
 # Find me here
-* https://www.linkedin.com/in/imamul-haque-khan-557032195/
-* https://github.com/rajakhan017
+
